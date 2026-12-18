@@ -1,4 +1,0 @@
-wrangler.jsonc
-src/**
-node_modules/**
-.git/**
